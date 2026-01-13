@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Droid Builder</title>
+    <link rel="stylesheet" type="text/css" href="appStyle.css">
+    <link rel="stylesheet" type="text/css" href="buildstyle.css">
+</head>
+<body>
+    <h1>Droid Builder</h1>
+    
+<form action="BuildDroid" method="post">
+    <h2>Select Droid Type to Build:</h2>
+    
+    <input type="radio" id="battle" name="droidType" value="Battle" checked>
+    <label for="battle">Battle Droid</label><br>
+    
+    <input type="radio" id="protocol" name="droidType" value="Protocol">
+    <label for="protocol">Protocol Droid</label><br>
+    
+    <input type="radio" id="security" name="droidType" value="Security">
+    <label for="security">Security Droid</label><br><br>
+    
+    <button type="submit">Build Droid</button>
+</form>
+    
+    <br>
+    <button type="button" onclick="window.location.href='index.html'">Go to Home Page</button>
+    <button type="button" onclick="window.location.href='database.html'">Go to Droid Database</button>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Droid Database</title>
+    <link rel="stylesheet" type="text/css" href="appStyle.css">
+    <link rel="stylesheet" type="text/css" href="buildstyle.css">
+</head>
+<body>
+    <h1>Droid Database</h1>
+    
+    <h2>Query Droid Database</h2>
+<!-- First form -->
+<form action="QueryDroid" method="post">
+    <label for="droidID">Enter Droid ID</label>
+    <input type="text" id="droidID" name="droidID" placeholder="e.g., BTL-HT-44" required>
+    <button type="submit">Retrieve Droid Data</button>
+</form>
+
+<!-- Second form -->
+<form action="DisplayDroid" method="post">
+    <label for="droidType">Select Droid Type:</label>
+    <select name="droidType" id="droidType">
+        <option value="Battle">Battle Droid</option>
+        <option value="Protocol">Protocol Droid</option>
+        <option value="Security">Security Droid</option>
+    </select>
+    <button type="submit">Display Droids</button>
+</form>
+    <br>
+    <button type="button" onclick="window.location.href='index.html'">Go to Home Page</button>
+    <button type="button" onclick="window.location.href='builder.html'">Go to Droid Builder</button>
+</body>
+</html>

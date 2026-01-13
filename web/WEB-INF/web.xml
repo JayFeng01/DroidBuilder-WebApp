@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="5.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee           https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd">
+    <display-name>Assignment5</display-name>
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+    <servlet>
+        <servlet-name>BuildDroid</servlet-name>
+        <servlet-class>jay.SERVLETS.BuildDroid</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BuildDroid</servlet-name>
+        <url-pattern>/BuildDroid</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>DisplayDroid</servlet-name>
+        <servlet-class>jay.SERVLETS.DisplayDroid</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DisplayDroid</servlet-name>
+        <url-pattern>/DisplayDroid</url-pattern>
+    </servlet-mapping>
+    <!-- QueryDroid Servlet -->
+    <servlet>
+        <servlet-name>QueryDroid</servlet-name>
+        <servlet-class>jay.SERVLETS.QueryDroid</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>QueryDroid</servlet-name>
+        <url-pattern>/QueryDroid</url-pattern>
+    </servlet-mapping>
+</web-app>
